@@ -1,0 +1,127 @@
+/* =========================================
+   Task 4: External CSS & Styling
+   Theme: Modern Dark Mode
+========================================= */
+
+/* --- Root Variables Fixed (Single Colon) --- */
+:root {
+    --bg-dark: #0a0a0a;
+    --card-bg: #1a1a1a;
+    --accent-gold: #d4af37;
+    --text-light: #ffffff;
+    --text-muted: #a0a0a0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- Header --- */
+.top-header {
+    background-color: #000;
+    padding: 1.5rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--accent-gold);
+}
+
+.brand-wrapper h1 { color: var(--accent-gold); font-size: 1.8rem; }
+
+.nav-menu { display: flex; list-style: none; gap: 20px; }
+
+.nav-link { 
+    color: white; 
+    text-decoration: none; 
+    font-weight: bold; 
+    padding: 8px 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover, .active-page { color: var(--accent-gold); }
+
+/* --- WIDER MAIN CONTENT --- */
+.main-content {
+    width: 95%;      /* Increased from previous 80% or 5% padding */
+    max-width: 1400px; 
+    margin: 40px auto;
+    flex-grow: 1;
+}
+
+/* --- EVENTS GRID (Better Arranged) --- */
+.event-cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); /* Larger minimum width */
+    gap: 30px;
+}
+
+.event-item {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid #333;
+    transition: 0.3s ease;
+}
+
+.event-item:hover { transform: translateY(-10px); border-color: var(--accent-gold); }
+
+.event-item img {
+    width: 100%;
+    height: 220px; /* Slightly taller images */
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* --- WIDER REGISTRATION BOX --- */
+.form-box {
+    max-width: 800px; /* Increased from 550px for a "Wide" feel */
+    margin: 0 auto;
+    background-color: var(--card-bg);
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid #333;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.input-row { margin-bottom: 20px; }
+
+.input-row label { display: block; margin-bottom: 8px; color: var(--accent-gold); }
+
+.input-row input, .input-row select {
+    width: 100%;
+    padding: 14px;
+    background-color: #000;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 8px;
+}
+
+/* --- Buttons --- */
+.action-button {
+    background-color: var(--accent-gold);
+    color: black;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.action-button:hover { background-color: #f1c40f; transform: scale(1.02); }
+
+/* --- Footer --- */
+.site-footer { text-align: center; padding: 30px; border-top: 1px solid #333; margin-top: auto; }

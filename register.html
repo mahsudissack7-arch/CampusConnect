@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CampusConnect | Register</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="top-header">
+        <div class="brand-wrapper"><h1>CampusConnect</h1></div>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="events.html" class="nav-link">Events</a></li>
+                <li><a href="register.html" class="nav-link active-page">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <div class="form-box">
+            <h2 style="color: var(--accent-gold); margin-bottom: 30px; text-align: center;">EVENT REGISTRATION</h2>
+            
+            <div id="registration-success" style="display: none; background: #1a4a1a; border: 1px solid #4CAF50; padding: 20px; border-radius: 8px; margin-bottom: 25px; text-align: center;">
+                Registration Successful! We look forward to seeing you.
+            </div>
+
+            <form id="student-reg-form">
+                <div class="input-row">
+                    <label>Student Admission Number *</label>
+                    <input type="text" id="adm-input" placeholder="e.g. ADM/26/1234">
+                </div>
+                <div class="input-row">
+                    <label>Full Name *</label>
+                    <input type="text" id="name-input" placeholder="Your Official Name">
+                </div>
+                <div class="input-row">
+                    <label>Select an Event</label>
+                    <select id="event-select">
+                        <option>Cultural Week</option>
+                        <option>Sports Day</option>
+                        <option>Students' Election</option>
+                        <option>Tree Planting Day</option>
+                    </select>
+                </div>
+                <div class="input-row">
+                    <label>Email Address *</label>
+                    <input type="email" id="email-input" placeholder="student@college.edu">
+                </div>
+                <button type="submit" class="action-button" style="width: 100%;">SUBMIT REGISTRATION</button>
+            </form>
+        </div>
+    </main>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
